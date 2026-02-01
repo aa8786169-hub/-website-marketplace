@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Marketplace - Buy & Sell Websites</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-image: url('https://via.placeholder.com/1920x1080?text=Replace+with+your+image+URL'); /* Replace with your uploaded image URL */
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            background-attachment: fixed; /* Optional: makes it fixed on scroll */
+        }
+        header { background-color: rgba(51, 51, 51, 0.8); color: white; text-align: center; padding: 1rem; } /* Semi-transparent to show background */
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; background-color: rgba(255, 255, 255, 0.9); border-radius: 5px; } /* Semi-transparent white overlay for readability */
+        .product { background: rgba(255, 255, 255, 0.95); margin: 1rem 0; padding: 1rem; border-radius: 5px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .product h3 { margin-top: 0; }
+        .product img { max-width: 100%; height: auto; }
+        form { background: rgba(255, 255, 255, 0.95); padding: 1rem; border-radius: 5px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, textarea, button { display: block; width: 100%; margin: 0.5rem 0; padding: 0.5rem; }
+        button { background-color: #333; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #555; }
+        .contact-info { margin-bottom: 1rem; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Website Marketplace</h1>
+        <p>Buy and sell high-quality websites. Custom-built for your needs!</p>
+    </header>
+    <div class="container">
+        <h2>Featured Websites for Sale</h2>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200?text=Sample+Website+1" alt="Sample Website">
+            <h3>E-commerce Site</h3>
+            <p>A fully functional online store with payment integration. Price: $500</p>
+            <button onclick="alert('Contact us to buy!')">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200?text=Sample+Website+2" alt="Sample Website">
+            <h3>Portfolio Site</h3>
+            <p>Showcase your work with this sleek portfolio template. Price: $200</p>
+            <button onclick="alert('Contact us to buy!')">Buy Now</button>
+        </div>
+        <!-- Add more products as needed -->
+
+        <h2>Contact Us to Sell Your Website</h2>
+        <div class="contact-info">
+            <p>Reach out directly:</p>
+            <p>Phone: 0770468475</p>
+            <p>Email: aa8786169@gmail.com</p>
+        </div>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Describe your website for sale" rows="4" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! We\'ll get back to you soon.');
+            // In a real site, you'd send this data to a server (e.g., via email or API)
+        });
+    </script>
+</body>
+</html>
